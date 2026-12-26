@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T04:08:38.616Z",
+  "generatedAt": "2026-12-26T04:08:18.645Z",
   "packages": {
     "packagist:symfony/ux-image": {
-      "total": 8967,
+      "total": 9020,
       "stars": 1,
       "daily": {
         "2026-09-28": 1,
@@ -79,11 +79,12 @@
         "2026-12-20": 110,
         "2026-12-21": 306,
         "2026-12-22": 302,
-        "2026-12-23": 356
+        "2026-12-23": 356,
+        "2026-12-24": 228
       }
     },
     "packagist:symfony/ux-cloudflare-image": {
-      "total": 661,
+      "total": 666,
       "stars": 0,
       "daily": {
         "2026-10-13": 1,
@@ -126,7 +127,7 @@
       }
     },
     "packagist:symfony/ux-cloudinary-image": {
-      "total": 1179,
+      "total": 1197,
       "stars": 0,
       "daily": {
         "2026-10-12": 18,
@@ -190,7 +191,7 @@
       }
     },
     "packagist:symfony/ux-imgix-image": {
-      "total": 537,
+      "total": 542,
       "stars": 0,
       "daily": {
         "2026-10-13": 1,
@@ -222,7 +223,7 @@
       }
     },
     "packagist:symfony/ux-keycdn-image": {
-      "total": 536,
+      "total": 541,
       "stars": 0,
       "daily": {
         "2026-10-13": 1,
@@ -253,7 +254,7 @@
       }
     },
     "packagist:symfony/ux-imagor-image": {
-      "total": 1164,
+      "total": 1173,
       "stars": 0,
       "daily": {
         "2026-11-04": 2,
@@ -298,7 +299,8 @@
         "2026-12-20": 5,
         "2026-12-21": 89,
         "2026-12-22": 126,
-        "2026-12-23": 40
+        "2026-12-23": 40,
+        "2026-12-24": 1
       }
     }
   }
